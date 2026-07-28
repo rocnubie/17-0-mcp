@@ -1,0 +1,24 @@
+{
+  "name": "msa-17-0-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for 17-0 — canonical website knowledge for AI clients.",
+  "homepage": "https://17-0.site",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "claude",
+    "cursor",
+    "windsurf",
+    "17-0",
+    "game"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
