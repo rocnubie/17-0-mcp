@@ -2,7 +2,7 @@
 
 > 17-0 - Build the Perfect NFL Roster
 
-[![MCP Badge](https://lobehub.com/badge/mcp/rocniubi-17-0-mcp)](https://lobehub.com/mcp/rocniubi-17-0-mcp)
+[![MCP Badge](https://lobehub.com/badge/mcp/rocnubie-17-0-mcp)](https://lobehub.com/mcp/rocnubie-17-0-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Read Only](https://img.shields.io/badge/server-read--only-2ea44f)](#tools)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](https://nodejs.org)
@@ -77,7 +77,7 @@ npx -y @smithery/cli install 17-0-mcp --client claude
 ### Install from source
 
 ```bash
-git clone https://github.com/Rocniubi/17-0-mcp.git
+git clone https://github.com/rocnubie/17-0-mcp.git
 cd 17-0-mcp
 pnpm install
 ```
