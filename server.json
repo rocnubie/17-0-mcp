@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.rocnubie/17-0-mcp",
   "title": "17-0 MCP",
-  "description": "Free 17-0 game. Spin all-time NFL teams, draft 7 legends, simulate a 17-game regular season,",
-  "version": "0.1.0",
+  "description": "Free 17-0 game. Spin all-time NFL teams, draft 7 legends, simulate a 17-game regular season",
+  "version": "0.1.1",
   "websiteUrl": "https://17-0.site",
   "repository": {
     "url": "https://github.com/rocnubie/17-0-mcp",
